@@ -19,6 +19,8 @@ A C driver and STM32CubeIDE demo for a 16×2 HD44780-compatible character LCD. T
 
 The demo configures PA0–PA5 as push-pull outputs. The driver transfers the high nibble first and uses blocking HAL delays for write-only communication.
 
+[Browse the demo source](Core/Src/main.c) · [View the CubeIDE configuration](stm32-4bit-character-lcd.ioc)
+
 ## Build and run
 
 1. Download and extract the [STM32CubeIDE source package](stm32-4bit-character-lcd-source.zip). Import the extracted project and select the **Debug** build configuration.
